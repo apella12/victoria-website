@@ -1,0 +1,46 @@
+:root {
+  color-scheme: light;
+  font-family: Georgia, "Times New Roman", serif;
+  color: #293943;
+  background: #f7f5f1;
+  line-height: 1.65;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: #28647c; }
+a:hover { color: #653e6d; }
+img { display: block; max-width: 100%; height: auto; }
+.site-header { background: #fff; border-bottom: 1px solid #e4deda; }
+.header-inner, main, footer { width: min(1100px, 90%); margin: auto; }
+.header-inner { padding: 1.5rem 0 1rem; text-align: center; }
+.brand { color: #503c58; font-size: 1.8rem; letter-spacing: .12em; text-decoration: none; text-transform: uppercase; }
+.tagline { color: #687881; margin: .2rem 0 1rem; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: .4rem 1.25rem; font-family: Arial, sans-serif; font-size: .9rem; }
+nav a { padding: .3rem 0; text-decoration: none; }
+nav a[aria-current="page"] { color: #503c58; border-bottom: 2px solid #927796; }
+main { min-height: 60vh; padding: 3rem 0 4rem; }
+h1, h2 { color: #503c58; line-height: 1.25; font-weight: normal; }
+h1 { font-size: clamp(2rem, 5vw, 3rem); margin: 0 0 1.5rem; }
+h2 { font-size: 1.6rem; }
+.intro { max-width: 760px; }
+.books, .gallery, .awards-images { display: grid; gap: 2rem; }
+.books { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.book { background: #fff; border: 1px solid #e4deda; padding: 2rem; }
+.book img { margin: 0 auto 1.5rem; max-height: 330px; }
+.book h2 { margin-top: 0; }
+.portrait { float: left; width: 139px; margin: 0 1.5rem 1rem 0; }
+.feature { margin: 2rem 0; max-width: 700px; }
+figure { margin: 0; }
+figcaption { color: #536871; font-size: .95rem; padding-top: .5rem; }
+.gallery { grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr)); margin-top: 2rem; align-items: start; }
+.gallery img { width: 100%; }
+.gallery figure, .awards-images figure { background: #fff; padding: .75rem; border: 1px solid #e4deda; }
+.awards-images { grid-template-columns: repeat(auto-fit, minmax(min(100%, 180px), 1fr)); align-items: center; margin-top: 2rem; }
+.awards-images img { margin: auto; }
+.contact { font-size: 1.2rem; }
+footer { border-top: 1px solid #e4deda; padding: 1.5rem 0 2rem; color: #687881; font-size: .9rem; }
+@media (max-width: 500px) {
+  main { padding-top: 2rem; }
+  .portrait { float: none; margin-bottom: 1rem; }
+}
